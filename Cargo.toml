@@ -11,3 +11,13 @@ keywords = ["ring-buffer", "lock-free", "spsc", "telemetry", "concurrency"]
 categories = ["concurrency", "data-structures"]
 
 [dependencies]
+
+[dev-dependencies]
+criterion = { version = "0.5", default-features = false }
+
+[[bench]]
+name = "throughput"
+harness = false
+
+[profile.bench]
+debug = true
