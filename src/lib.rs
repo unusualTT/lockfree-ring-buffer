@@ -70,6 +70,11 @@ pub mod spsc;
 pub use cache_padded::CachePadded;
 pub use pod::Pod;
 
+// Compile and run the README examples as doctests.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+struct ReadmeDoctests;
+
 /// Rounds a requested capacity up to the next power of two.
 ///
 /// # Panics
