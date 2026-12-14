@@ -1,0 +1,13 @@
+[package]
+name = "lockfree-ring-buffer"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.73"
+authors = ["Raimi Adebayo"]
+license = "MIT"
+description = "Bounded lock-free SPSC ring buffer with a lossy overwrite-oldest mode for telemetry"
+readme = "README.md"
+keywords = ["ring-buffer", "lock-free", "spsc", "telemetry", "concurrency"]
+categories = ["concurrency", "data-structures"]
+
+[dependencies]
